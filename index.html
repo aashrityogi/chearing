@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Special Greeting 🎉</title>
+    <style>
+        body {
+            margin: 0;
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background: url('https://images.unsplash.com/photo-1519681393784-d120267933ba') no-repeat center center/cover;
+            font-family: "Segoe UI", sans-serif;
+            text-align: center;
+        }
+
+        .card {
+            background: rgb(89 200 219 / 90%);
+            padding: 30px;
+            border-radius: 1%;
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.3);
+            max-width: 450px;
+            animation: fadeIn 1.2s ease-in-out;
+        }
+
+        h1 {
+            color: #ff3366;
+            font-size: 2rem;
+            margin-bottom: 10px;
+        }
+
+        p {
+            font-size: 1.2rem;
+            color: #444;
+        }
+
+        img {
+            
+            width: 150px;
+            border-radius: 20%;
+            margin-bottom: 15px;
+            animation: zoomIn 1s ease-in-out;
+        }
+
+        .btn {
+            display: inline-block;
+            margin-top: 20px;
+            background: #ff3366;
+            color: white;
+            text-decoration: none;
+            padding: 12px 20px;
+            border-radius: 10px;
+            font-size: 1rem;
+            transition: 0.3s;
+        }
+
+        .btn:hover {
+            background: hsl(140, 100%, 51%);
+        }
+
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+                transform: scale(0.9);
+            }
+
+            to {
+                opacity: 1;
+                transform: scale(1);
+            }
+        }
+
+        @keyframes zoomIn {
+            from {
+                transform: scale(0);
+                opacity: 0;
+            }
+
+            to {
+                transform: scale(1);
+                opacity: 1;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <audio autoplay loop>
+        <source src="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-1.mp3" type="audio/mpeg">
+    </audio>
+
+    <div class="card">
+        <img src="image/smile.jpeg" alt="Pic">
+        <h1>🎂 Happy Birthday 🎂</h1>
+        <p>You are special and loved ❤️</p>
+        <a href="latter.html" class="btn">💌 Go Next</a>
+    </div>
+</body>
+
+</html>

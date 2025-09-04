@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Your Letter 💌</title>
+    <style>
+        body {
+            margin: 0;
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background: url('https://wallpaperaccess.com/full/1629832.jpg') no-repeat center center/cover;
+            font-family: "Segoe UI", cursive;
+            text-align: center;
+            padding: 20px;
+            overflow: hidden;
+            visibility: 0.1;
+        }
+
+        .letter {
+            background: url('https://img.freepik.com/free-photo/pink-valentine-background_1409-6947.jpg');
+            padding: 30px;
+            border-radius: 20px;
+            box-shadow: transparent;
+            max-width: 500px;
+            animation: slideUp 1s ease-in-out;
+            border-color: hwb(130 3% 1%);
+            
+        }
+
+        h1 {
+            font-size: 1.8rem;
+            color: #ff3366;
+            margin-bottom: 15px;
+        }
+
+        p {
+            font-family: 'https://fonts.google.com/share?selection.family=Baloo+Bhai+2:wght@400..800';
+            font-size: 1.2rem;
+            color: rgb(#4400ff, rgb(28, 255, 28), #ff00f2);
+            line-height: 1.6;
+        }
+
+        .btn{
+            display: inline-block;
+            margin-top: 20px;
+            background: #ff3366;
+            color: white;
+            text-decoration: none;
+            padding: 12px 20px;
+            border-radius: 10px;
+            font-size: 1rem;
+            transition: 0.3;
+        }
+
+        .btn:hover{
+            background-color: aqua;
+        }
+
+        @keyframes slideUp {
+            from {
+                opacity: 0;
+                transform: translateY(40px);
+            }
+
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <div class="letter">
+        <h1>💌 My Special Message For You</h1>
+        <p>
+            <b> You are the most special person in my life ❤️
+            I hope this day brings you joy, love, and happiness.
+            I am so lucky to have you. 💕
+            Happy Birthday once again  </b>
+        </p>
+        <div>
+            <a href="again.html" class="btn"><b>Go Next</b></a>
+        </div>
+    </div>
+
+    <!-- Confetti Library -->
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+    <script>
+        // Run confetti automatically when page loads
+        function startConfetti() {
+            const duration = 3 * 1000;
+            const end = Date.now() + duration;
+
+            (function frame() {
+                confetti({
+                    particleCount: 6,
+                    angle: 60,
+                    spread: 55,
+                    origin: { x: 0 }
+                });
+                confetti({
+                    particleCount: 6,
+                    angle: 120,
+                    spread: 55,
+                    origin: { x: 1 }
+                });
+
+                if (Date.now() < end) {
+                    requestAnimationFrame(frame);
+                }
+            })();
+        }
+
+        window.onload = startConfetti;
+    </script>
+</body>
+
+</html>
